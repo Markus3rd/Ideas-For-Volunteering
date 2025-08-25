@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Ideas & Volunteering</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">Idea<span>Bridge</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ideas.html">Ideas</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1>Volunteer Opportunities</h1>
+      <p class="muted">Find an idea you vibe with and hit volunteer. Organizers will see your interest.</p>
+    </section>
+
+    <section>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search ideas by title..." />
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="local">Local</option>
+          <option value="international">International</option>
+        </select>
+      </div>
+      <div id="volunteerList" class="list"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> IdeaBridge — Built by students, for students.</p>
+    </div>
+    <script src="assets/app.js"></script>
+  </footer>
+
+<script>
+  initVolunteerPage();
+</script>
+</body>
+</html>
